@@ -12,4 +12,6 @@ Power BI, Power Query, DAX
 
 ## Dashboard
 ![Dashboard](ds_dashboard.png)
-![data](powerbi_project.xlsx)
+
+## Dataset
+![dataset](powerbi_project.xlsx)
